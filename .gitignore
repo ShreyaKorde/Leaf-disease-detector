@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models_smoke/
+smoke_data/
+*_gradcam.png
+.DS_Store
+# Keep the final model for deployment: remove the next line's comment to ignore it
+# models/

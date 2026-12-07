@@ -1,0 +1,226 @@
+{
+  "_note": "Keys match folder names from the dataset (e.g. Tomato___Early_blight). These are general guidance entries: replace/extend them with advice from a cited source such as your state agriculture university, ICAR or a local KVK advisory, and name that source in your README.",
+  "Tomato___Early_blight": {
+    "summary": "Fungal disease causing brown spots with concentric rings, usually on older leaves first.",
+    "actions": [
+      "Remove and destroy badly affected leaves.",
+      "Avoid overhead watering; water at the base in the morning.",
+      "Rotate crops and improve air circulation between plants.",
+      "Ask a local agriculture officer which fungicide is approved for your region."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "summary": "Fast-spreading disease with dark, water-soaked patches; thrives in cool, humid weather.",
+    "actions": [
+      "Remove and bag infected plants; do not compost them.",
+      "Keep foliage dry and avoid dense planting.",
+      "Act quickly: this disease can destroy a crop within days.",
+      "Check local advisories for approved fungicides."
+    ]
+  },
+  "Potato___Early_blight": {
+    "summary": "Dark concentric-ring spots on leaves, often when plants are stressed.",
+    "actions": [
+      "Remove infected foliage.",
+      "Maintain balanced fertilization and irrigation.",
+      "Rotate with non-solanaceous crops."
+    ]
+  },
+  "Apple___Apple_scab": {
+    "summary": "Fungal disease causing olive-green to black scabby spots on leaves and fruit.",
+    "actions": [
+      "Rake and destroy fallen leaves in autumn.",
+      "Prune for airflow.",
+      "Consult local advisories for a spray schedule."
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "summary": "Reddish-brown pustules on both leaf surfaces.",
+    "actions": [
+      "Plant resistant hybrids where available.",
+      "Monitor early; severe cases may need a fungicide per local advice."
+    ]
+  },
+  "_healthy": {
+    "summary": "No disease detected. The leaf looks healthy.",
+    "actions": [
+      "Keep monitoring regularly and maintain good irrigation and nutrition."
+    ]
+  },
+  "_default": {
+    "summary": "No curated advice is stored for this class yet.",
+    "actions": [
+      "Isolate affected plants if possible.",
+      "Take a clear photo and consult a local agriculture extension officer."
+    ]
+  },
+  "Apple___Black_rot": {
+    "summary": "Fungal disease causing purple-edged leaf spots (frog-eye), rotting fruit and cankers on limbs.",
+    "actions": [
+      "Prune out dead wood and cankered branches and destroy them.",
+      "Remove mummified fruit from the tree and ground.",
+      "Improve airflow through pruning.",
+      "Check local advisories for an approved spray schedule."
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "summary": "Fungal disease with bright yellow-orange leaf spots; needs both apple and nearby cedar/juniper hosts.",
+    "actions": [
+      "Remove nearby juniper/cedar galls if practical.",
+      "Plant resistant apple varieties where available.",
+      "Ask a local advisor about protective fungicide timing in spring."
+    ]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "summary": "White powdery fungal growth on leaves, causing curling and stunted shoots.",
+    "actions": [
+      "Prune to open the canopy and improve airflow.",
+      "Avoid excess nitrogen fertilizer that drives soft new growth.",
+      "Consult local advice on approved fungicides."
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "summary": "Rectangular tan to gray lesions running between leaf veins; favored by warm, humid weather.",
+    "actions": [
+      "Rotate crops and manage residue (tillage or burial) since the fungus overwinters in debris.",
+      "Choose tolerant hybrids.",
+      "Scout early; severe cases may need a fungicide per local advice."
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "summary": "Long cigar-shaped gray-green to tan lesions on leaves, favored by moderate temperatures and humidity.",
+    "actions": [
+      "Plant resistant hybrids.",
+      "Rotate crops and manage crop residue.",
+      "Monitor before tasseling; consult local advice on fungicide if severe."
+    ]
+  },
+  "Grape___Black_rot": {
+    "summary": "Fungal disease causing brown leaf spots with dark borders and shriveled black fruit.",
+    "actions": [
+      "Remove mummified berries and infected leaves.",
+      "Prune for airflow and sun exposure.",
+      "Follow a local spray schedule starting early in the season."
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "summary": "Trunk disease causing tiger-stripe leaf discoloration and spotted fruit; no cure once established.",
+    "actions": [
+      "Prune out and destroy affected wood in dry weather.",
+      "Protect pruning wounds.",
+      "Consult a local viticulture advisor; severely affected vines may need removal."
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "summary": "Fungal leaf spotting causing dark brown irregular patches and early leaf drop.",
+    "actions": [
+      "Remove and destroy infected leaves.",
+      "Improve canopy airflow.",
+      "Check local advisories for fungicide options."
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "summary": "Serious bacterial disease spread by psyllid insects; causes blotchy yellow leaves and misshapen bitter fruit. No cure.",
+    "actions": [
+      "Report suspected cases to your local agriculture authority promptly.",
+      "Control psyllid insects as advised locally.",
+      "Infected trees are usually removed to protect others; confirm with an expert."
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "summary": "Bacterial disease causing small dark angular leaf spots, shot-holes and fruit blemishes.",
+    "actions": [
+      "Plant tolerant varieties.",
+      "Avoid overhead irrigation.",
+      "Ask a local advisor about copper-based or other approved sprays."
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "summary": "Bacterial disease causing small water-soaked spots turning brown on leaves and fruit.",
+    "actions": [
+      "Use certified disease-free seed and transplants.",
+      "Avoid working in wet plants and avoid overhead watering.",
+      "Rotate crops; check local advice on copper-based sprays."
+    ]
+  },
+  "Potato___Late_blight": {
+    "summary": "Fast-spreading disease with dark water-soaked lesions and white mold underneath in humid weather.",
+    "actions": [
+      "Remove and destroy infected plants and volunteer potatoes.",
+      "Keep foliage dry and avoid dense planting.",
+      "Act quickly and check local advisories for approved fungicides."
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "summary": "White powdery fungal coating on leaf surfaces, leading to yellowing and early leaf death.",
+    "actions": [
+      "Space plants for airflow and sun.",
+      "Remove heavily infected leaves.",
+      "Plant resistant varieties; consult local advice on fungicides."
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "summary": "Fungal disease with small purple spots that enlarge and give leaves a scorched look.",
+    "actions": [
+      "Remove infected leaves after harvest.",
+      "Avoid overhead watering and overcrowding.",
+      "Use resistant varieties and clean planting stock."
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "summary": "Bacterial disease causing small dark greasy spots on leaves and rough spots on fruit.",
+    "actions": [
+      "Use disease-free seed and transplants.",
+      "Avoid overhead irrigation and handling wet plants.",
+      "Rotate crops; ask locally about copper-based sprays."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "summary": "Fungal disease causing pale yellow patches on top of leaves and olive-gray mold underneath; common in humid, enclosed spaces.",
+    "actions": [
+      "Improve ventilation and reduce humidity (especially in greenhouses).",
+      "Water at the base and avoid wetting leaves.",
+      "Remove badly infected leaves; check local fungicide advice."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "summary": "Fungal disease with many small circular spots with dark borders and gray centers, starting on lower leaves.",
+    "actions": [
+      "Remove infected lower leaves.",
+      "Mulch and water at the base to avoid splash.",
+      "Rotate crops; check local advice on fungicides."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "summary": "Tiny pests causing stippled yellowing leaves and fine webbing, worst in hot dry weather.",
+    "actions": [
+      "Rinse leaf undersides with a strong water spray.",
+      "Encourage natural predators and avoid broad-spectrum insecticides that kill them.",
+      "Ask a local advisor about approved miticides if infestation is heavy."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "summary": "Fungal disease causing brown spots with concentric rings on leaves, stems and fruit.",
+    "actions": [
+      "Remove infected leaves and improve airflow.",
+      "Avoid overhead watering.",
+      "Rotate crops; check local advice on fungicides."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "summary": "Virus spread by whiteflies causing upward-curled, yellowed leaves and stunted plants. No cure.",
+    "actions": [
+      "Remove and destroy infected plants.",
+      "Control whiteflies (nets, sticky traps, local advice).",
+      "Use resistant varieties where available."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "summary": "Virus causing mottled light and dark green leaves and distorted growth; spreads by contact and tools.",
+    "actions": [
+      "Remove and destroy infected plants.",
+      "Wash hands and disinfect tools; avoid tobacco contact before handling plants.",
+      "Use resistant varieties and clean seed."
+    ]
+  }
+}
