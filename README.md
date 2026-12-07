@@ -2,6 +2,14 @@
 
 Transfer-learning image classifier (MobileNetV2, PyTorch) with OpenCV augmentation and a Streamlit app.
 
+A transfer-learning image classifier that identifies 38 plant leaf conditions
+(PlantVillage, ~54K images) using MobileNetV2 in PyTorch. A custom OpenCV
+augmentation pipeline (rotation, brightness scaling, background filtering)
+improves robustness to difficult lighting: accuracy under simulated harsh
+lighting rises from 96.50% to 99.46%, with clean accuracy unchanged (~99.7%).
+The Streamlit app returns the predicted disease, a confidence score,
+suggested actions and a Grad-CAM heatmap showing what the model focused on.
+
 ## Project layout
 
 ```
