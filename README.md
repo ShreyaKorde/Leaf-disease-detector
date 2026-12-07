@@ -107,7 +107,8 @@ python smoke_test.py
 - Deploy the app publicly
 
 ## Output Result
-<img width="657" height="282" alt="image" src="https://github.com/user-attachments/assets/864b4a0c-5ac2-4fa6-8481-56dee6a4ddbf" />
+
+<img width="988" height="817" alt="image" src="https://github.com/user-attachments/assets/194e3f87-70b9-45bf-92a2-6706680f2be2" />
 
 <img width="470" height="730" alt="image" src="https://github.com/user-attachments/assets/eda06b13-fff8-4048-92aa-928ee0ebfc8b" />
 
