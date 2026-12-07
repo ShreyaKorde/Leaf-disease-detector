@@ -106,4 +106,10 @@ python smoke_test.py
 - Export to ONNX/TFLite for on-device inference
 - Deploy the app publicly
 
+## Output Result
+<img width="657" height="282" alt="image" src="https://github.com/user-attachments/assets/864b4a0c-5ac2-4fa6-8481-56dee6a4ddbf" />
+
+<img width="470" height="730" alt="image" src="https://github.com/user-attachments/assets/eda06b13-fff8-4048-92aa-928ee0ebfc8b" />
+
+
 
